@@ -1,0 +1,5 @@
+101,Cat Collar,200,Adjustable nylon collar for cats,collars
+102,Dog Collar,300,Padded collar for medium dogs,collars
+103,Rope Tug Toy,450,Cotton rope toy for dogs,pet toys
+104,Bird Cage,3500,Two-perch cage for small birds,cages
+105,Puppy Dry Food 1kg,1200,Chicken and rice formula,food
